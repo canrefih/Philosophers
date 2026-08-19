@@ -1,0 +1,8 @@
+*.o
+*.a
+philo
+philo_bonus
+*.dSYM/
+.vscode/
+.idea/
+.DS_Store
